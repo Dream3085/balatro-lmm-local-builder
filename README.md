@@ -8,9 +8,10 @@ of the 2024 `balatro-mobile-builder`.
 
 > **AI assistance disclosure**
 > This guide and the included scripts were drafted with the help of an AI coding
-> agent (DeepSeek) during a hands-on troubleshooting and testing session. The
-> repository owner provided the environment, made the decisions, and reviewed
-> the result. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
+> agent, **DeepSeek** (`deepseek-flash` via DeepSeek Harness), during a hands-on
+> troubleshooting and testing session. The repository owner provided the
+> environment, made the decisions, and reviewed the result. See
+> [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
 > **Why this exists**
 > The [Bilibili tutorial](https://www.bilibili.com/opus/1033746457228738568)
