@@ -6,6 +6,11 @@
 `balatro-mobile-builder`，而是用 **Lovely Mobile Maker（LMM）** 在本地构建
 带 Lovely 的 Android APK，再导入 Steamodded 和 Mod。
 
+> **AI 参与说明**
+> 本教程和脚本由 AI 编程助手（DeepSeek）在一次实际排错与测试过程中协助整理、
+> 编写；仓库维护者提供了环境、做出决策并审核结果。详见
+> [AI_DISCLOSURE.md](AI_DISCLOSURE.md)。
+
 > **为什么不用 B 站教程里的旧工具？**
 > [该教程](https://www.bilibili.com/opus/1033746457228738568) 用
 > `balatro-mobile-builder` 生成 APK，再往手机里复制 Mods 和 dump。
